@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>VAULTED Society| Luxury Collection</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">VAULTED Society|</div>
+
+    <nav class="nav-links">
+        <a onclick="filterProducts('watch')">Watches</a>
+        <a onclick="filterProducts('sneaker')">Sneakers</a>
+        <a onclick="filterProducts('tshirt')">T-Shirts</a>
+    </nav>
+
+    <div class="nav-actions">
+        <input id="searchInput" placeholder="Search luxury items...">
+
+        <select id="sortPrice">
+            <option value="default">Sort</option>
+            <option value="low">Price ↑</option>
+            <option value="high">Price ↓</option>
+        </select>
+
+        <div class="wishlist-icon">❤️ <span id="wishlist-count">0</span></div>
+        <div class="cart-icon" onclick="toggleCart()">🛒 <span id="cart-count">0</span></div>
+    </div>
+</header>
+
+<section class="hero">
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="fashion.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>Reserved for the Remarkable</h1>
+        <p>Curated masterpieces. Iconic sneakers. Premium streetwear.</p>
+        <button onclick="scrollToProducts()">Explore Collection</button>
+    </div>
+</section>
+
+<section id="products" class="products"></section>
+
+<!-- PRODUCT MODAL -->
+<div id="productModal" class="modal">
+    <div class="modal-content">
+        <span onclick="closeModal()" class="close">×</span>
+        <img id="modal-img">
+        <h2 id="modal-title"></h2>
+        <div id="modal-price"></div>
+        <div id="modal-rating"></div>
+        <p id="modal-story"></p>
+        <button id="shareBtn">Share</button>
+    </div>
+</div>
+
+<!-- CART -->
+<div id="cart" class="cart">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <h3>Total ₹ <span id="total-price">0</span></h3>
+</div>
+
+<footer>© 2026 VAULTED | Academic Project</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
